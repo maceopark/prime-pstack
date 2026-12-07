@@ -44,7 +44,6 @@ export const SEAMS = [
 	{ id: "setup-verify-selector", from: /- never write a selector you have not confirmed is available(?! \()/g, to: "- never write a selector you have not confirmed is available (`await rlm.find_models(<query>)` returns exact `provider/id` selectors)" },
 
 	// Shipped roster (mirrors the upstream Cursor split with Prime Agent selectors; gpt-6-astra takes the OpenAI seat).
-	{ id: "roster-code", from: /your configured (feature|refactoring|bug-fix|perf-issue|hillclimb|how-explorer|why-investigators) model \(default inherit-parent; omit `model=`\)/g, to: "your configured $1 model (default `zai/glm-5.3`)" },
 	// Delegation sentences in the poteto-mode Subagents section and the workflow skills.
 	{ id: "pi-agents-standard", from: /Pi's Agent Skills standard/g, to: "the Agent Skills standard" },
 	{ id: "pi-session-trail", from: /a workspace-verified Pi session, a retained pi-subagents run record, or a pushed branch/g, to: "a workspace-verified Prime Agent session, a spawned child's transcript, or a pushed branch" },
